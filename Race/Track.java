@@ -3,18 +3,13 @@
 package Race;
 
 public class Track {
-	private int finishedRacers;
+	private int finishedRacers = 0;
 
-	public Track() {
-		this.finishedRacers = 0;
-	}
-
-	public synchronized int getFinishedRacers() {
+	public int getFinishedRacers() {
 		return finishedRacers;
 	}
 
-	public synchronized int racerFinished() {
-		finishedRacers++;
-		return finishedRacers;
+	public void setFinishedRacers(int finishedRacers) {
+		this.finishedRacers = finishedRacers;
 	}
 }
