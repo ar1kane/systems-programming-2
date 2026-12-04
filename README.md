@@ -1,4 +1,4 @@
-# System Programming 2 - Course Assignments
+# Work 2 - Course Assignments
 
 **Course:** System Programming (תכנות מערכות)
 
