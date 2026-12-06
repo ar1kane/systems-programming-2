@@ -1,5 +1,4 @@
 /*
- * Assignment 2 - Question 1
  * Students:
  * Ilan Lashinker - 324946839
  * Darii Sandalov - 345975858
